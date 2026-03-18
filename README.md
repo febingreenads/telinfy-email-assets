@@ -1,0 +1,1 @@
+# Telinfy Email Assets
